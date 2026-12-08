@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinnera Divya – Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-in">
+    <a class="logo" href="#home">Kinnera Divya</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <span class="blob b1"></span><span class="blob b2"></span>
+  <div class="container hero-in">
+    <img class="photo" src="assets/photo.jpg" alt="Kinnera Divya" onerror="this.onerror=null;this.src='assets/placeholder.svg'">
+    <div>
+      <p class="hello">Hi, I’m</p>
+      <h1>Kinnera Divya</h1>
+      <p class="role">B.Tech CSE Student · Java Full Stack Trainee</p>
+      <p class="intro">I’m from Hyderabad and I enjoy building web applications and solving problems with code. Currently learning Java, Spring Boot and Hibernate.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn" href="mailto:divyakinnera6@gmail.com">Contact Me</a>
+      </div>
+      <p class="social">
+        <a href="https://github.com/kinnera-divya">GitHub</a> ·
+        <a href="https://linkedin.com/in/kinnera-divya">LinkedIn</a>
+      </p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>I’m a Computer Science and Engineering student at Bapatla Engineering College with a CGPA of 8.71. I have built web projects using Node.js, Express and SQL databases, and I am now training in Java Full Stack development. I like clean code, learning new tools and working with a team.</p>
+      <div class="stats">
+        <div class="stat"><span class="num" data-count="8.71" data-dec="2">0</span><span class="lbl">B.Tech CGPA</span></div>
+        <div class="stat"><span class="num" data-count="2">0</span><span class="lbl">Internships</span></div>
+        <div class="stat"><span class="num" data-count="4">0</span><span class="lbl">Projects</span></div>
+        <div class="stat"><span class="num" data-count="5">0</span><span class="lbl">Certifications</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="alt">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="box"><h3>Languages</h3><p>Java, Python, JavaScript, SQL, C (basic)</p></div>
+        <div class="box"><h3>Web</h3><p>HTML, CSS, Node.js, Express.js, REST APIs</p></div>
+        <div class="box"><h3>Databases</h3><p>MySQL, SQLite</p></div>
+        <div class="box"><h3>Tools</h3><p>Git, GitHub, VS Code, Render</p></div>
+        <div class="box"><h3>Core Subjects</h3><p>OOP, DSA, DBMS</p></div>
+        <div class="box"><h3>Python Libraries</h3><p>Pandas, NumPy</p></div>
+      </div>
+      <p class="note">Currently learning: Spring Boot, Hibernate, React</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <h2>Experience</h2>
+
+      <div class="item">
+        <h3>Java Full Stack Trainee</h3>
+        <p class="meta">Codegnan IT Solutions, Hyderabad · Aug 2026 – Present</p>
+        <ul>
+          <li>Training in Core and Advanced Java with Spring Boot and Hibernate.</li>
+          <li>Building front ends with HTML, CSS, JavaScript and React/Angular connected to MySQL.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <h3>Artificial Intelligence Intern</h3>
+        <p class="meta">BIST Technologies Pvt. Ltd. (Online) · May 2025 – June 2025</p>
+        <ul>
+          <li>Built a Python “Guess My Number” game using AI decision logic and binary search.</li>
+          <li>Worked with conditional logic and user input handling.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <h3>Web Development Intern</h3>
+        <p class="meta">Eligo (Online) · Jun 2024 – Jul 2024</p>
+        <ul>
+          <li>Built a music player web app using HTML, CSS and JavaScript.</li>
+          <li>Made a responsive layout and added playback controls with JavaScript.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="alt">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="cards">
+
+        <article class="card">
+          <h3>Smart Public Transport System</h3>
+          <p class="meta">Nov 2025 – Apr 2026</p>
+          <p>A full-stack APSRTC portal with Passenger, Conductor and Admin modules.</p>
+          <ul>
+            <li>REST APIs for bus services, ticketing and conductor management.</li>
+            <li>SQLite database design with seed data.</li>
+            <li>Session-based login for Admin and Conductor.</li>
+          </ul>
+          <p class="tags">Express.js · SQLite · REST APIs · Sessions</p>
+          <div class="card-links"><a class="btn small primary" href="https://smart-public-transport.onrender.com" target="_blank" rel="noopener">Live Demo</a></div>
+        </article>
+
+        <article class="card">
+          <h3>Course Enrollment Management System</h3>
+          <p class="meta">Core Java 21 · Console application</p>
+          <p>A console app where admins manage courses and students enroll in them. Data is saved in files.</p>
+          <ul>
+            <li>Admin and Student roles using an abstract User class.</li>
+            <li>File handling so data is kept between runs.</li>
+            <li>Validation for batches and course capacity, plus enrollment cancellation.</li>
+          </ul>
+          <p class="tags">Java 21 · OOP · File Handling · Enums</p>
+          <div class="card-links"><a class="btn small primary" href="https://github.com/kinnera-divya/Course-Enrollment-Management-System" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub</a></div>
+        </article>
+
+        <article class="card">
+          <h3>Online Payment App</h3>
+          <p class="meta">Core Java · Console application</p>
+          <p>A console demo where the user chooses UPI or card and makes a payment.</p>
+          <ul>
+            <li>Abstract PaymentMethod class with UPI and Card subclasses.</li>
+            <li>Card number is masked when displayed.</li>
+            <li>Amount validation and a simple menu.</li>
+          </ul>
+          <p class="tags">Java · Abstraction · Polymorphism · Inheritance</p>
+          <div class="card-links"><a class="btn small primary" href="https://github.com/kinnera-divya/OnlinePaymentApp" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub</a></div>
+        </article>
+
+        <article class="card">
+          <h3>AI-Based Guess My Number</h3>
+          <p class="meta">May – June 2025</p>
+          <p>A game where the computer guesses your number using binary search.</p>
+          <ul>
+            <li>Halves the search range after every guess.</li>
+            <li>Handles user input and conditions.</li>
+          </ul>
+          <p class="tags">Python · Binary Search · AI Logic</p>
+        </article>
+
+      </div>
+      <p class="repo-strip">Team work: <a href="https://github.com/beccse2026/Batch-B6" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Batch B6 repository</a></p>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <h2>Education</h2>
+      <div class="item">
+        <h3>B.Tech, Computer Science and Engineering</h3>
+        <p class="meta">Bapatla Engineering College, Bapatla · 2022 – 2026 · CGPA 8.71</p>
+      </div>
+      <div class="item">
+        <h3>Intermediate</h3>
+        <p class="meta">JRR Navodaya Junior College, Gurazala · 93.2%</p>
+      </div>
+      <div class="item">
+        <h3>Class X</h3>
+        <p class="meta">Saint Joseph’s High School, Rentachintala · 87.6%</p>
+      </div>
+
+      <h2 class="sub">Certifications</h2>
+      <ul class="certs">
+        <li>Generative AI – Google Cloud</li>
+        <li>Big Data Computing – NPTEL</li>
+        <li>Python Full Stack – EduSkills</li>
+        <li>Artificial Intelligence – IBM</li>
+        <li>Introduction to Java – SoloLearn</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>Feel free to reach out for opportunities or just to say hi.</p>
+      <p>Email: <a href="mailto:divyakinnera6@gmail.com">divyakinnera6@gmail.com</a></p>
+      <p>Phone: <a href="tel:+916301382198">+91 6301382198</a></p>
+      <p><a href="https://github.com/kinnera-divya">GitHub</a> · <a href="https://linkedin.com/in/kinnera-divya">LinkedIn</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Kinnera Divya</p>
+</footer>
+
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top">↑</a>
+<script src="script.js"></script>
+</body>
+</html>
