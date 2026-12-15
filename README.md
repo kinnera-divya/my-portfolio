@@ -6,7 +6,7 @@ I'm a Computer Science and Engineering graduate with an interest in building web
 
 ## 🌐 Live Portfolio
 
-[**Visit My Portfolio**](#)
+[**Visit My Portfolio**](https://my-portfolio-silk-phi-61.vercel.app/)
 
 ## 👩‍💻 About Me
 
